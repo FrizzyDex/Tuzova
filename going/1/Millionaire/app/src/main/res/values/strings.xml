@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Millionaire</string>
+    <string name="button">Button</string>
+    <string name="textview">0</string>
+    <string name="wintext">YOU WIN! :)</string>
+    <string name="loosetext">YOU LOOSE :(</string>
+    <string name="startvalue" />
+    <string name="replay_message">Попытаетесь ещё раз?</string>
+</resources>
